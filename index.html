@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CareerConnect - Job Board</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>CareerConnect</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#jobs">Jobs</a></li>
+            <li><a href="#candidate">Candidate</a></li>
+            <li><a href="#employer">Employer</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero" id="home">
+        <h1>Find Your Dream Job</h1>
+        <p>Connecting talented candidates with top companies.</p>
+
+        <input type="text" id="searchInput" placeholder="Search jobs...">
+        <button onclick="searchJobs()">Search</button>
+        <p id="result"></p></p>
+    </div>
+</header>
+
+<section id="jobs">
+    <h2>Featured Jobs</h2>
+
+    <div class="job-container">
+
+        <div class="job-card">
+            <h3>Frontend Developer</h3>
+            <p>Company: TechNova</p>
+            <p>Location: Chennai</p>
+            <button>Apply Now</button>
+        </div>
+
+        <div class="job-card">
+            <h3>Java Developer</h3>
+            <p>Company: InnovateX</p>
+            <p>Location: Bangalore</p>
+            <button>Apply Now</button>
+        </div>
+
+        <div class="job-card">
+            <h3>Data Analyst</h3>
+            <p>Company: DataSphere</p>
+            <p>Location: Hyderabad</p>
+            <button>Apply Now</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="candidate">
+    <h2>Candidate Dashboard</h2>
+    <div class="dashboard">
+        <p>✔ Profile Completion: 85%</p>
+        <p>✔ Applications Submitted: 12</p>
+        <p>✔ Interviews Scheduled: 3</p>
+    </div>
+</section>
+
+<section id="employer">
+    <h2>Employer Dashboard</h2>
+    <div class="dashboard">
+        <p>✔ Active Job Posts: 8</p>
+        <p>✔ Applications Received: 124</p>
+        <p>✔ Shortlisted Candidates: 18</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea placeholder="Message"></textarea>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 CareerConnect. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
